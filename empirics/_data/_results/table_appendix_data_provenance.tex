@@ -1,0 +1,24 @@
+\begin{table}[p]
+\centering
+\caption{Data Construction and Source Lineage}
+\label{tab:data_construction}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{2.8cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+Series & Use in thesis & Source lineage & Quarterly treatment / transformation \\
+\midrule
+Real GDP growth $y_t$ & Oil VAR outcome, policy VAR outcome, loss variable & BEA real GDP via FRED \texttt{GDPC1} \citep{FREDGDPC1} & Level series transformed to $y_t$ \\
+GDP-deflator inflation $\pi_t$ & Oil VAR outcome, policy VAR outcome, loss variable & BEA GDP deflator via FRED \texttt{GDPDEF} \citep{FREDGDPDEF} & Level series transformed to $\pi_t$ \\
+Federal funds rate $i_t$ & Oil and policy VAR instrument & FRED \texttt{FEDFUNDS} \citep{FREDFEDFUNDS} via \citet{McKayWolf2023} & Retained in levels and used in percent \\
+Commodity-price control $p_t^{com}$ & Policy-VAR control & \citet{Ramey2016} replication series \texttt{LPCOM} via \citet{McKayWolf2023} & Retained as quarterly McKay--Wolf series; upstream construction averages monthly Ramey observations to quarter; used in log-level form \\
+K\"anzig oil-news shock $\varepsilon_t^o$ & Non-policy disturbance & K\"anzig oil-news replication materials \citep{Kanzig2021,KanzigReplicationOilSupplyNews} & Monthly observations averaged to quarter; not re-estimated or re-standardized \\
+Gertler--Karadi shock $\nu_t^{GK}$ & Monetary-policy shock span & \citet{Ramey2016} replication series \texttt{mp1\_tc} via \citet{McKayWolf2023} & Retained as quarterly McKay--Wolf series; upstream construction averages monthly Ramey observations to quarter; original units retained; early missing values are zero-filled only inside the monetary-policy VAR \\
+Romer--Romer shock $\nu_t^{RR}$ & Monetary-policy shock span & Updated Romer--Romer \texttt{resid\_full} \citep{RomerRomer2004,WielandYang2020,WielandOpenICPSR2021} via \citet{McKayWolf2023} & Retained in original quarterly units \\
+Aruoba--Drechsel shock & Robustness-only alternative policy span & \citet{AruobaDrechsel2022} replication lineage via \citet{McKayWolf2023} & Retained as quarterly McKay--Wolf series; upstream construction averages monthly observations to quarter; original units retained; 31 early missing values are zero-filled only inside the robustness monetary-policy VAR \\
+Miranda--Agrippino--Ricco shock & Robustness-only alternative policy span & \citet{MirandaAgrippinoRicco2021} structural-VAR instrumental-variable posterior-median shock via \citet{McKayWolf2023} & Retained in original quarterly units; 20 early missing values are zero-filled only inside the robustness monetary-policy VAR \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\noindent\footnotesize Notes: The table consolidates the data inputs used by the main analysis and the robustness-only alternative policy span. Exact runtime column names, available-support ranges, and file-level construction details are reported in the replication package file \texttt{DATA\_CONSTRUCTION.md}.
+\end{table}

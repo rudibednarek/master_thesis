@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Feasible Policy-Rule Comparison under the Maintained Loss Metric}
+\label{tab:main_rule_menu}
+\scriptsize
+\renewcommand{\arraystretch}{1.03}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Rule & Draw-median loss ratio & 16th--84th pct. & Loss change vs.\ history & Max impl.\ error \\
+\midrule
+Historical response path & 1.000 & n.a. & 0.0\% (historical baseline) & n.a. \\
+NGDP growth targeting & 0.929 & [0.798, 1.019] & 7.1\% lower & 0.398 \\
+Strict inflation targeting & 1.271 & [0.955, 1.855] & 27.1\% higher & 0.135 \\
+Optimal Policy & 0.885 & [0.762, 0.965] & 11.5\% lower & n.a. \\
+\bottomrule
+\end{tabular}
+\par\smallskip\noindent\footnotesize Notes: The loss column reports the posterior median of draw-level loss ratios relative to the historical response path. The interval column reports the corresponding 16th--84th percentile range. The loss-change column translates the draw-median ratio into the percentage improvement or worsening relative to the historical baseline. The implementation-error column reports the maximum absolute rule residual over the first thirty quarters for rule counterfactuals. It is not defined for the optimal-policy counterfactual because that object minimizes the maintained loss directly rather than approximating a rule residual.\\
+\end{table}

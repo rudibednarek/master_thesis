@@ -1,0 +1,37 @@
+Thesis release reproduction manifest
+Stage: all
+Generated: 2026-05-11 12:19:00
+MATLAB: 23.2.0.2428915 (R2023b) Update 4
+RNG seed: 0
+Manifest rows checked: 30
+
+empirics/_data/_results/figure_data_main_var_inputs.png | main | figure_png | visible | 542407 bytes | 2026-05-11 12:11:28
+empirics/_data/_results/table_data_main_descriptive.tex | main | table_tex | visible | 1312 bytes | 2026-05-11 12:11:24
+empirics/_data/_results/table_appendix_data_provenance.tex | main | table_tex | visible | 3152 bytes | 2026-05-11 12:11:24
+empirics/var_inputs/_results/figure_oil_var.png | main | figure_png | visible | 355626 bytes | 2026-05-11 12:12:02
+empirics/var_inputs/_results/figure_mp_joint.png | main | figure_png | visible | 671983 bytes | 2026-05-11 12:11:49
+empirics/var_inputs/_results/IS_mp_base.mat | main | mat | intermediate | 46123243 bytes | 2026-05-11 12:11:45
+empirics/var_inputs/_results/IS_oil_var.mat | main | mat | intermediate | 23209781 bytes | 2026-05-11 12:12:00
+empirics/policy_counterfactuals/_results/figure_main_ngdp_growth.png | main | figure_png | visible | 493031 bytes | 2026-05-11 12:12:08
+empirics/policy_counterfactuals/_results/figure_main_ngdp_growth_implementation_error.png | main | figure_png | visible | 99676 bytes | 2026-05-11 12:12:10
+empirics/policy_counterfactuals/_results/figure_main_strict_it.png | main | figure_png | visible | 525784 bytes | 2026-05-11 12:12:15
+empirics/policy_counterfactuals/_results/figure_main_optimal_policy.png | main | figure_png | visible | 539576 bytes | 2026-05-11 12:12:19
+empirics/policy_counterfactuals/_results/table_main_rule_menu.tex | main | table_tex | visible | 1320 bytes | 2026-05-11 12:12:32
+empirics/policy_counterfactuals/_results/figure_appendix_ngdp_level.png | main | figure_png | visible | 460130 bytes | 2026-05-11 12:12:23
+empirics/policy_counterfactuals/_results/figure_appendix_real_growth_stabilization.png | main | figure_png | visible | 478243 bytes | 2026-05-11 12:12:28
+empirics/policy_counterfactuals/_results/figure_appendix_interest_rate_peg.png | main | figure_png | visible | 472569 bytes | 2026-05-11 12:12:32
+empirics/policy_counterfactuals/_results/table_appendix_rule_loss_comparison.tex | main | table_tex | visible | 429 bytes | 2026-05-11 12:12:32
+empirics/var_inputs/_results/table_appendix_lag_selection_summary.tex | robustness | table_tex | visible | 344 bytes | 2026-05-11 12:12:34
+empirics/policy_counterfactuals/_results/table_robustness_policy_span.tex | robustness | table_tex | visible | 868 bytes | 2026-05-11 12:18:12
+empirics/policy_counterfactuals/_results/table_robustness_post1988_common_sample.tex | robustness | table_tex | visible | 827 bytes | 2026-05-11 12:18:12
+empirics/policy_counterfactuals/_results/table_robustness_lag_results.tex | robustness | table_tex | visible | 1554 bytes | 2026-05-11 12:18:12
+empirics/policy_counterfactuals/_results/table_robustness_deterministic_terms.tex | robustness | table_tex | visible | 1222 bytes | 2026-05-11 12:18:12
+empirics/policy_counterfactuals/_results/table_robustness_diagnostics.tex | robustness | table_tex | visible | 2518 bytes | 2026-05-11 12:18:12
+extensions/post_zlb_2019/empirics/var_inputs/_results/post_zlb_2019q2_swanson/figure_post_zlb_2019_oil_var.png | extension | figure_png | visible | 310943 bytes | 2026-05-11 12:18:27
+extensions/post_zlb_2019/empirics/var_inputs/_results/post_zlb_2019q2_swanson/figure_post_zlb_2019_mp_joint_fg_target.png | extension | figure_png | visible | 661627 bytes | 2026-05-11 12:18:48
+extensions/post_zlb_2019/empirics/var_inputs/_results/post_zlb_2019q2_swanson/IS_oil_var_post_zlb_2019.mat | extension | mat | intermediate | 23319824 bytes | 2026-05-11 12:18:26
+extensions/post_zlb_2019/empirics/var_inputs/_results/post_zlb_2019q2_swanson/IS_mp_post_zlb_2019_fg_target.mat | extension | mat | intermediate | 46189306 bytes | 2026-05-11 12:18:46
+extensions/post_zlb_2019/empirics/policy_counterfactuals/_results/post_zlb_2019q2_swanson/figure_post_zlb_2019_fg_target_ngdp_growth.png | extension | figure_png | visible | 398723 bytes | 2026-05-11 12:18:52
+extensions/post_zlb_2019/empirics/policy_counterfactuals/_results/post_zlb_2019q2_swanson/figure_post_zlb_2019_fg_target_strict_it.png | extension | figure_png | visible | 391482 bytes | 2026-05-11 12:18:56
+extensions/post_zlb_2019/empirics/policy_counterfactuals/_results/post_zlb_2019q2_swanson/figure_post_zlb_2019_fg_target_optimal_policy.png | extension | figure_png | visible | 465024 bytes | 2026-05-11 12:19:00
+extensions/post_zlb_2019/empirics/policy_counterfactuals/_results/post_zlb_2019q2_swanson/table_post_zlb_2019_fg_target_core_comparison.tex | extension | table_tex | visible | 1160 bytes | 2026-05-11 12:19:00

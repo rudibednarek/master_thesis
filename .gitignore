@@ -1,0 +1,16 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.tmp
+*.bak
+
+# Local caches and histories
+.cache/
+.Rhistory

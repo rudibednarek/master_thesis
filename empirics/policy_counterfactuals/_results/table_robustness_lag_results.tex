@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Lag-Selection Robustness}
+\label{tab:robustness_lag_results}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.16\textwidth} c c >{\raggedright\arraybackslash}X c c c c c}
+\toprule
+Specification & Oil $p$ & Policy $p$ & Change & NGDP loss & Strict inflation loss & Optimal loss & H1 & H2 \\
+\midrule
+Headline GK--RR & 3 & 4 & n.a. & 0.929 & 1.271 & 0.885 & Yes & Yes \\
+Oil lag $p=2$ & 2 & 4 & Re-estimate only the oil VAR with one fewer lag. & 0.942 & 1.471 & 0.902 & Yes & Yes \\
+Oil lag $p=4$ & 4 & 4 & Re-estimate only the oil VAR with one additional lag. & 0.891 & 1.316 & 0.836 & Yes & Yes \\
+Policy lag $p=3$ & 3 & 3 & Re-estimate only the monetary-policy VAR with one fewer lag. & 0.881 & 1.203 & 0.831 & Yes & Yes \\
+Policy lag $p=5$ & 3 & 5 & Re-estimate only the monetary-policy VAR with one additional lag. & 0.936 & 1.184 & 0.891 & Yes & Yes \\
+AIC lag stress & 4 & 7 & Use the AIC-selected high-lag pair. & 0.978 & 1.183 & 0.918 & Yes & Yes \\
+BIC lag stress & 1 & 1 & Use the BIC-selected low-lag pair. & 0.983 & 1.639 & 0.814 & Yes & Yes \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\noindent\footnotesize Notes: The first four checks alter one lag order at a time around the main $(3,4)$ lag pair. The final two rows apply criterion-based lag choices from Table~\ref{tab:robustness_lag_selection}. Hypothesis verdicts follow the same loss-ratio rules as Table~\ref{tab:robustness_policy_span}.\\
+\end{table}

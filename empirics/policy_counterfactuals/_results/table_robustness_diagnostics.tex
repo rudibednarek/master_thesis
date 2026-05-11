@@ -1,0 +1,37 @@
+\begin{table}[htbp]
+\centering
+\caption{VAR Diagnostics}
+\label{tab:appendix_robustness_var_diagnostics}
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccc}
+\toprule
+Specification & VAR & Sample & Lag & Root & $Q(8)$ & $Q(12)$ & Zero fill \\
+\midrule
+Headline GK--RR & Oil VAR & 1975Q1--2007Q4 & 3 & 0.928 & <0.001 & <0.001 & -- \\
+Headline GK--RR & Monetary-policy VAR & 1975Q1--2007Q4 & 4 & 0.939 & <0.001 & <0.001 & 55 / 0 \\
+AD/MAR span & Oil VAR & 1975Q1--2007Q4 & 3 & 0.928 & <0.001 & <0.001 & -- \\
+AD/MAR span & Monetary-policy VAR & 1975Q1--2007Q4 & 4 & 0.949 & <0.001 & <0.001 & 31 / 20 \\
+Post-1988 common sample & Oil VAR & 1988Q4--2007Q4 & 3 & 0.875 & 0.168 & 0.633 & -- \\
+Post-1988 common sample & Monetary-policy VAR & 1988Q4--2007Q4 & 4 & 0.982 & <0.001 & <0.001 & 0 / 0 \\
+Oil lag p=2 & Oil VAR & 1975Q1--2007Q4 & 2 & 0.890 & <0.001 & <0.001 & -- \\
+Oil lag p=2 & Monetary-policy VAR & 1975Q1--2007Q4 & 4 & 0.939 & <0.001 & <0.001 & 55 / 0 \\
+Oil lag p=4 & Oil VAR & 1975Q1--2007Q4 & 4 & 0.913 & 0.003 & <0.001 & -- \\
+Oil lag p=4 & Monetary-policy VAR & 1975Q1--2007Q4 & 4 & 0.939 & <0.001 & <0.001 & 55 / 0 \\
+Policy lag p=3 & Oil VAR & 1975Q1--2007Q4 & 3 & 0.928 & <0.001 & <0.001 & -- \\
+Policy lag p=3 & Monetary-policy VAR & 1975Q1--2007Q4 & 3 & 0.939 & <0.001 & <0.001 & 55 / 0 \\
+Policy lag p=5 & Oil VAR & 1975Q1--2007Q4 & 3 & 0.928 & <0.001 & <0.001 & -- \\
+Policy lag p=5 & Monetary-policy VAR & 1975Q1--2007Q4 & 5 & 0.938 & <0.001 & <0.001 & 55 / 0 \\
+AIC lag stress & Oil VAR & 1975Q1--2007Q4 & 4 & 0.913 & 0.003 & <0.001 & -- \\
+AIC lag stress & Monetary-policy VAR & 1975Q1--2007Q4 & 7 & 0.962 & <0.001 & <0.001 & 55 / 0 \\
+BIC lag stress & Oil VAR & 1975Q1--2007Q4 & 1 & 0.858 & <0.001 & <0.001 & -- \\
+BIC lag stress & Monetary-policy VAR & 1975Q1--2007Q4 & 1 & 0.902 & <0.001 & <0.001 & 55 / 0 \\
+Intercept-only VARs & Oil VAR & 1975Q1--2007Q4 & 3 & 0.952 & <0.001 & <0.001 & -- \\
+Intercept-only VARs & Monetary-policy VAR & 1975Q1--2007Q4 & 4 & 0.978 & <0.001 & <0.001 & 55 / 0 \\
+Quadratic-trend VARs & Oil VAR & 1975Q1--2007Q4 & 3 & 0.907 & <0.001 & <0.001 & -- \\
+Quadratic-trend VARs & Monetary-policy VAR & 1975Q1--2007Q4 & 4 & 0.928 & <0.001 & <0.001 & 55 / 0 \\
+\bottomrule
+\end{tabular}
+}
+\par\smallskip\noindent\footnotesize Notes: Zero-fill entries report the two policy-shock columns. Oil-VAR rows have no policy-shock zero-fill. $Q(8)$ and $Q(12)$ are portmanteau p-values for residual serial correlation up to 8 and 12 lags, respectively.\\
+\end{table}

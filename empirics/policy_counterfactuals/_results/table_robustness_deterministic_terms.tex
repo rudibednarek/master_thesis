@@ -1,0 +1,20 @@
+\begin{landscape}
+\begin{table}[p]
+\centering
+\caption{Deterministic-Term Robustness}
+\label{tab:robustness_deterministic_terms}
+\small
+\setlength{\tabcolsep}{4.0pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{5.0cm} >{\raggedright\arraybackslash}X c c c c c}
+\toprule
+Specification & Deterministic terms in both VARs & Change & NGDP loss & Strict inflation loss & Optimal loss & H1 & H2 \\
+\midrule
+Headline GK--RR & Intercept and linear trend. & Main specification. & 0.929 & 1.271 & 0.885 & Yes & Yes \\
+Intercept-only VARs & Intercept only. & Remove the linear trend from the oil and monetary-policy VARs. & 0.901 & 1.224 & 0.866 & Yes & Yes \\
+Quadratic-trend VARs & Intercept, linear trend, and quadratic trend. & Add a quadratic trend to the oil and monetary-policy VARs. & 0.886 & 1.134 & 0.826 & Yes & Yes \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\noindent\footnotesize Notes: Loss entries are normalized by the historical oil-shock response path inside each deterministic-term specification. Hypothesis verdicts follow the same loss-ratio rules as Table~\ref{tab:robustness_policy_span}.\\
+\end{table}
+\end{landscape}
